@@ -10,3 +10,4 @@ Here is a list of DNS providers who support DNSSEC an let you manage TLSA record
 |[Gandi](https://www.gandi.net/en)|Yes|Yes|
 
 
+See also [this list from heise.de](https://www.heise.de/ct/artikel/Hoster-und-Registrare-mit-DNSSEC-Diensten-2643530.html) in german and focused on german providers. - Last updated: April 2017
