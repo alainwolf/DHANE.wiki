@@ -6,4 +6,6 @@ Here is a list of DNS providers who support DNSSEC an let you manage TLSA record
 | Provider      | DNSSEC Support | TLSA Support  |
 | ------------- | -------------- | ------------- |
 | Cloudflare    | Yes            | Yes           |
+| EasyDNS       | Yes            | Yes           |
+
 
