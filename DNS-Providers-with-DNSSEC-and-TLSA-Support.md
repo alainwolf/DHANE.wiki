@@ -8,6 +8,7 @@ Here is a list of DNS providers who support DNSSEC an let you manage TLSA record
 |[Cloudflare](https://www.cloudflare.com/)|Yes|Yes|
 |[EasyDNS](https://easydns.com/)|Yes|Yes|
 |[Gandi](https://www.gandi.net/en)|Yes|Yes|
+|[OVH](https://www.ovh.com/)|Yes|Yes|
 
 
 See also [this list from heise.de](https://www.heise.de/ct/artikel/Hoster-und-Registrare-mit-DNSSEC-Diensten-2643530.html) in german and focused on german providers. - Last updated: April 2017
