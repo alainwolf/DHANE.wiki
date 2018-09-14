@@ -1,5 +1,5 @@
 DNS providers often just support a subset of the [DNS record types](https://en.wikipedia.org/wiki/List_of_DNS_record_types).
-Additionally to be validated by [DANE](https://en.wikipedia.org/wiki/DNS-based_Authentication_of_Named_Entities), the domain needs to be signed and trusted with [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions).
+Additionally, for the certificates to be validated by [DANE](https://en.wikipedia.org/wiki/DNS-based_Authentication_of_Named_Entities), the domain needs to be signed and trusted with [DNSSEC](https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions).
 
 Here is a list of DNS providers who support DNSSEC an let you manage TLSA records:
 
